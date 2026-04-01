@@ -1,0 +1,105 @@
+/* 🌈 Background */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(-45deg, #667eea, #764ba2, #6dd5ed, #2193b0);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+}
+
+/* 🎞️ Animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🧊 Glass Card */
+.container {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  width: 320px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  animation: fadeIn 1s ease;
+}
+
+/* ✨ Fade Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* 🔍 Input Group */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* 🧾 Input */
+input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+
+/* 🔥 Button */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #ff7e5f;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+button:hover {
+  transform: scale(1.05);
+  background: #ff512f;
+}
+
+/* ⏳ Loader */
+.loader {
+  margin: 15px auto;
+  border: 4px solid rgba(255,255,255,0.3);
+  border-top: 4px solid white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: none;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* 🌤️ Weather Box */
+.weather-box {
+  margin-top: 20px;
+  animation: fadeIn 0.5s ease;
+}
+
+.weather-box img {
+  width: 80px;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 400px) {
+  .container {
+    width: 90%;
+  }
+}
